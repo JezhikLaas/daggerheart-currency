@@ -20,6 +20,18 @@
         "de": "Gold, Silber und Kupfer oder Pfund, Schilling und Penny: Daggerheart rechnet jetzt in der Währung deiner Welt.",
         "en": "Gold, silver and copper or pounds, shillings and pence: Daggerheart now counts in the currency of your world."
       }
+    },
+    {
+      "id": "daggerheart-currency-1.0.0",
+      "date": "2026-12-31",
+      "title": {
+        "de": "Daggerheart: Campaign Currency 1.0",
+        "en": "Daggerheart: Campaign Currency 1.0"
+      },
+      "text": {
+        "de": "Version 1.0 ist da: eigene Münzarten mit Wechselgeld, Einrichtungsassistent und Übernahme vorhandener Handvoll, Beutel und Truhen.",
+        "en": "Version 1.0 is here: your own coins with change, a setup assistant and migration of existing handfuls, bags and chests."
+      }
     }
   ]
 }
