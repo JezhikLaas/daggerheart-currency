@@ -1,0 +1,25 @@
+{
+  "id": "daggerheart-currency",
+  "summary": {
+    "de": "Ersetzt Handvoll, Beutel und Truhen durch die Währung deiner Welt: bis zu acht Münzarten, Wechselgeld inklusive.",
+    "en": "Replaces handfuls, bags and chests with the currency of your world: up to eight kinds of coins, change included."
+  },
+  "requirements": {
+    "de": "Foundry 14; Daggerheart ab 2.11",
+    "en": "Foundry 14; Daggerheart 2.11 or later"
+  },
+  "announcements": [
+    {
+      "id": "daggerheart-currency-0.1.0",
+      "date": "2026-10-25",
+      "title": {
+        "de": "Neu: Daggerheart: Campaign Currency",
+        "en": "New: Daggerheart: Campaign Currency"
+      },
+      "text": {
+        "de": "Gold, Silber und Kupfer oder Pfund, Schilling und Penny: Daggerheart rechnet jetzt in der Währung deiner Welt.",
+        "en": "Gold, silver and copper or pounds, shillings and pence: Daggerheart now counts in the currency of your world."
+      }
+    }
+  ]
+}
